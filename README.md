@@ -29,4 +29,5 @@ Available Official machine configurations
 To assist you in creating NEXSGI firmware to operate and boot your SG Server, we developed the USB bootable builder Linux firmware tool for Windows and macOS.
 You can use the link below to register and download for free.
 All Public firmware is for free to create.
-[Download Builder](https://nexsgi.com)
+
+> [Download Builder](https://nexsgi.com)
