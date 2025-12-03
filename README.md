@@ -1,6 +1,9 @@
 # Waves SoundGrid Server for DIY user
 **Latest update for SG-Server v16.5**
 
+SoundGrid servers are the “number crunchers” that process audio in a SoundGrid network. Audio is streamed from an ASIO, Core Audio or SoundGrid audio interface to the server, processed by the server (instead of your computer) in low latency, and streamed back to the audio interface. Audio connections are established using a SoundGrid host application.
+[Learn more](https://www.waves.com/soundgrid-studio-system)
+
 # Configurations
 ## Recommended Component
 
@@ -14,8 +17,8 @@
 
 ** AMD CPU not recommended for now.
 
-Available Official machine configurations
-| Name | CPU | Ram | Mainboard | LAN Card | Rack Size | Price
+Available Official machine configurations from Waves
+| Name | CPU | Ram | Mainboard | LAN Card | Rack Size | Price |
 |---- |---- |---- |---- |---- |---- |---- |
 | Titan-R SoundGrid Server | Intel® Core™ i9-14900 | 16GB | Gigabyte | Intel® I225-LM | 2U | $4,499 |
 | Titan SoundGrid Server | Intel® Core™ i9-14900 | 16GB | Gigabyte | Intel® I225-LM | 2U | $3,999 |
